@@ -1,0 +1,10 @@
+mkdir git_exp5
+cd git_exp5
+git init
+git clone https://github.com/USERNAME/REPOSITORY.git
+cd REPOSITORY
+git fetch origin
+git status
+git switch main 
+git rebase origin/main
+git log--oneline--decorate-8
